@@ -1,0 +1,251 @@
+Id,Name,AccountId,Amount,StageName,Probability,CloseDate,IsClosed,IsWon,OwnerId,CampaignId,CreatedDate
+0061h000003Xk3dmIA,"Jerde, Osinski and Luettgen - Frozen Silk Hat",0011h00000TRBNmHHS,30286,Qualification,20,2026-01-24,false,false,0051h00000osf04Y2f,7011h00000WO84C3Mh,2025-08-16
+0061h00000hVcPVz5Q,"Wisoky, Hickle and Pollich - Unbranded Silk Table",0011h00000fEIPiH64,112722,Closed Won,100,2025-02-06,true,true,0051h00000yHLXmN2X,7011h00000eRvl3rxm,2026-05-25
+0061h00000owH18W4w,"Hessel, Rodriguez and Emmerich - Sleek Aluminum Mouse",0011h000003X1qlRIn,24860,Closed Won,100,2025-05-13,true,true,0051h000002sWIopB5,7011h00000N9c09Vwr,2025-01-16
+0061h00000BwzyaCCF,Graham Inc - Incredible Metal Fish,0011h00000QD9Rc80u,78943,Needs Analysis,30,2025-02-08,false,false,0051h00000wzH4cmfC,,2026-02-18
+0061h00000MCJRvbqR,"Medhurst, Strosin and Koss - Refined Rubber Shoes",0011h00000T5bLlbyY,135076,Closed Won,100,2025-12-06,true,true,0051h00000b07JBKee,,2026-02-22
+0061h00000VLxr8HQ6,"Effertz, Rodriguez and Mohr - Modern Silk Table",0011h0000068sPzSLj,39561,Negotiation/Review,90,2026-05-15,false,false,0051h00000iLCzz2LI,7011h00000N9c09Vwr,2025-06-03
+0061h00000gbjxDMQo,Lang LLC - Rustic Marble Computer,0011h00000A9bzHOoI,12623,Closed Won,100,2025-08-07,true,true,0051h00000yHLXmN2X,,2026-03-07
+0061h00000EAtaS1NY,"Ward, Cole and Jakubowski - Awesome Rubber Table",0011h00000FNKngXUX,85797,Value Proposition,50,2025-10-31,false,false,0051h00000RfgpXrg8,7011h000004GLV2wOG,2025-08-17
+0061h00000s96HR7bZ,"Cormier, Kuvalis and Lakin - Handmade Silk Chicken",0011h00000zvTmoqlF,109675,Prospecting,10,2026-02-09,false,false,0051h00000kGKtSNB2,,2025-04-27
+0061h00000OxTNIrNV,Fisher and Sons - Elegant Concrete Hat,0011h00000nM7ujOSq,7286,Closed Won,100,2025-12-29,true,true,0051h00000osf04Y2f,,2025-01-25
+0061h00000iX5DAak8,Monahan Group - Oriental Granite Hat,0011h00000RdE6j1mY,44233,Prospecting,10,2025-12-16,false,false,0051h000002sWIopB5,,2025-01-27
+0061h00000Bwn2AqWh,Rohan and Sons - Elegant Bamboo Bike,0011h000003HSTzWcC,113137,Closed Won,100,2025-05-19,true,true,0051h00000iLCzz2LI,,2025-04-30
+0061h000006Ax80Txi,Schroeder LLC - Ergonomic Ceramic Chicken,0011h00000lJ3FWxbQ,17462,Closed Won,100,2025-10-10,true,true,0051h00000iLCzz2LI,7011h00000xBYnnOG1,2025-03-25
+0061h000001cKUSrsq,"Casper, Ward and Kunze - Modern Concrete Bike",0011h000001TksJkkW,61163,Negotiation/Review,90,2026-02-18,false,false,0051h000002sWIopB5,7011h00000xBYnnOG1,2026-01-20
+0061h00000wtZAE3er,Morissette - Kutch - Recycled Metal Shoes,0011h00000U3WtsLkB,122344,Closed Won,100,2026-03-20,true,true,0051h00000b07JBKee,,2026-06-28
+0061h00000NfEh0XjX,"Casper, Ward and Kunze - Generic Bronze Soap",0011h000001TksJkkW,21750,Value Proposition,50,2025-09-24,false,false,0051h00000yHLXmN2X,7011h00000kQjN49xA,2025-04-15
+0061h00000lZxdXLfP,"Collins, Lockman and Cremin - Generic Marble Pizza",0011h00000JlUgKs43,83685,Qualification,20,2026-02-16,false,false,0051h000002sWIopB5,7011h00000kQjN49xA,2026-02-13
+0061h00000wsIQffDc,"Osinski, Satterfield and Welch - Incredible Cotton Fish",0011h00000VH6d581k,57907,Negotiation/Review,90,2025-01-16,false,false,0051h00000osf04Y2f,7011h00000OdVfueZG,2025-02-22
+0061h00000U2OYNtut,Rowe Group - Licensed Cotton Cheese,0011h0000084eCOeKJ,11059,Prospecting,10,2025-04-23,false,false,0051h000002sWIopB5,,2026-04-17
+0061h00000VrvmAkP7,Toy Group - Modern Silk Gloves,0011h00000meavNvhv,63305,Value Proposition,50,2025-08-25,false,false,0051h0000008jIEybb,,2026-05-21
+0061h00000P44Wj5Yb,Bechtelar - Ratke - Handmade Cotton Gloves,0011h00000FG7j2Mmq,81899,Closed Won,100,2025-06-15,true,true,0051h0000008jIEybb,,2025-09-04
+0061h00000w0M6ctnd,"Schmitt, Hirthe and Sporer - Incredible Steel Hat",0011h00000OdTRJ7eP,79993,Value Proposition,50,2026-06-22,false,false,0051h00000osf04Y2f,7011h0000049c0A9ss,2025-03-09
+0061h00000wVNtKrM9,"Kub-Hayes, Conroy and Gleichner - Recycled Rubber Computer",0011h000005OSUiguc,60416,Closed Lost,0,2025-08-22,true,false,0051h00000yHLXmN2X,,2025-12-16
+0061h000000veQ1pr9,"Wisoky, Hickle and Pollich - Elegant Cotton Tuna",0011h00000fEIPiH64,143237,Qualification,20,2025-06-20,false,false,0051h0000008jIEybb,,2025-07-20
+0061h00000hGZjD1kz,Kunde - Goldner - Frozen Marble Hat,0011h00000LJjhXTSB,21944,Needs Analysis,30,2025-06-07,false,false,0051h00000yHLXmN2X,,2026-01-21
+0061h00000sL3raS0C,Feeney Group - Luxurious Wooden Ball,0011h000009vI7o1KP,107936,Prospecting,10,2026-03-31,false,false,0051h00000yHLXmN2X,,2025-08-02
+0061h00000iEc3nIWu,Kohler - Macejkovic - Sleek Granite Ball,0011h00000LNh5BupG,30420,Needs Analysis,30,2025-02-12,false,false,0051h00000aMK1moGP,,2025-12-02
+0061h00000bgWDJGGz,Reilly Group - Fresh Metal Hat,0011h00000jnXo20qA,9056,Value Proposition,50,2025-08-22,false,false,0051h00000osf04Y2f,7011h0000049c0A9ss,2025-11-17
+0061h0000085YUex7B,Lind - Trantow - Sleek Gold Car,0011h00000awtOGJwX,62957,Qualification,20,2026-05-06,false,false,0051h00000osf04Y2f,7011h00000OdVfueZG,2026-05-16
+0061h00000hQz9EREM,Kuphal - Hoeger - Fresh Cotton Chips,0011h00000nnb4a4NK,68294,Closed Won,100,2025-04-07,true,true,0051h00000RfgpXrg8,,2025-05-16
+0061h00000gc5HGqqA,Bechtelar - Wolf - Unbranded Aluminum Ball,0011h00000HtjVacvP,115096,Closed Won,100,2026-02-07,true,true,0051h00000kGKtSNB2,7011h00000xBYnnOG1,2026-01-08
+0061h00000Ajgw9oY0,Hermann - Lindgren - Generic Aluminum Chips,0011h00000JdOljAnD,66089,Needs Analysis,30,2026-01-14,false,false,0051h00000RfgpXrg8,7011h00000xQmm14Jd,2025-07-03
+0061h00000YSjE2oBQ,Hintz LLC - Fantastic Metal Gloves,0011h000001dOfj2ic,25556,Qualification,20,2026-04-02,false,false,0051h00000iLCzz2LI,,2025-07-18
+0061h00000e8ivqoz6,Graham Inc - Bespoke Cotton Table,0011h00000QD9Rc80u,79808,Needs Analysis,30,2026-02-23,false,false,0051h00000b07JBKee,7011h00000OdVfueZG,2025-04-30
+0061h00000hHV9RhZR,Ullrich and Sons - Intelligent Bamboo Hat,0011h00000zVq6QLOP,33626,Value Proposition,50,2025-10-21,false,false,0051h00000aMK1moGP,,2026-06-05
+0061h00000LZFJLFfA,"Bernier, Friesen and Willms - Bespoke Gold Soap",0011h00000mLMWQXXk,78934,Qualification,20,2026-01-03,false,false,0051h00000kGKtSNB2,,2026-03-23
+0061h00000z6oSeKHT,Donnelly Group - Gorgeous Bronze Pants,0011h00000hsdDeSRo,114002,Closed Won,100,2026-06-21,true,true,0051h00000osf04Y2f,7011h000004GLV2wOG,2025-12-21
+0061h00000FRPj4Un6,Bechtelar - Wolf - Fantastic Marble Car,0011h00000HtjVacvP,106558,Closed Won,100,2026-01-06,true,true,0051h00000yHLXmN2X,,2025-11-27
+0061h00000IyJJwutm,Toy Group - Bespoke Cotton Bike,0011h00000meavNvhv,130603,Closed Lost,0,2026-04-06,true,false,0051h0000008jIEybb,7011h00000WO84C3Mh,2026-04-18
+0061h00000NikESvxZ,"Erdman-Ernser, Bogan and Stamm - Frozen Aluminum Mouse",0011h00000lwV50Fuv,11195,Negotiation/Review,90,2025-12-11,false,false,0051h00000kGKtSNB2,,2025-12-23
+0061h00000dcsIFhWe,Little LLC - Rustic Steel Shoes,0011h0000070CxwNiP,30397,Needs Analysis,30,2026-03-27,false,false,0051h00000osf04Y2f,7011h00000ozZmDG0o,2025-10-29
+0061h00000ECfOR8Ki,Rippin - Smith - Recycled Steel Hat,0011h00000fSpVb5i6,121106,Prospecting,10,2026-06-14,false,false,0051h00000aMK1moGP,7011h00000PtRbiUlF,2025-07-11
+0061h000006ZtPWG9N,Rohan and Sons - Small Metal Cheese,0011h000003HSTzWcC,135820,Qualification,20,2026-01-07,false,false,0051h0000008jIEybb,,2025-07-27
+0061h000003Q6LlLIH,Monahan Group - Soft Wooden Fish,0011h00000RdE6j1mY,27052,Closed Won,100,2025-07-30,true,true,0051h00000wzH4cmfC,7011h00000xBYnnOG1,2025-04-25
+0061h00000LpcAkGlx,Reilly Group - Soft Gold Chicken,0011h00000jnXo20qA,53450,Closed Won,100,2025-12-04,true,true,0051h00000aMK1moGP,7011h0000049c0A9ss,2025-10-21
+0061h00000fHmidB3x,"Miller, Murazik and Fahey - Bespoke Bronze Shirt",0011h00000KPktsdau,146120,Needs Analysis,30,2025-12-30,false,false,0051h00000aMK1moGP,,2025-12-28
+0061h00000IliWsFAE,Wilkinson Group - Recycled Plastic Table,0011h00000jVBoRgCc,65447,Closed Lost,0,2026-02-18,true,false,0051h00000b07JBKee,7011h000003PM2WFAb,2026-06-01
+0061h00000gfA9J4iI,Hagenes and Sons - Bespoke Bamboo Tuna,0011h00000ffmMH3fz,123859,Needs Analysis,30,2026-02-18,false,false,0051h00000yHLXmN2X,,2025-09-12
+0061h00000k6JjggKZ,Treutel and Sons - Modern Aluminum Gloves,0011h00000Yc2xB5Cp,14896,Value Proposition,50,2026-02-15,false,false,0051h00000yHLXmN2X,7011h00000kQjN49xA,2025-02-18
+0061h00000MzSDwpEo,Oberbrunner - Klocko - Awesome Marble Hat,0011h00000SMkDA1f5,102498,Closed Won,100,2025-03-15,true,true,0051h00000aMK1moGP,7011h00000NkBsJCSI,2025-06-03
+0061h000000qdkDIHb,Lindgren Group - Handmade Rubber Salad,0011h00000huQ7KEkF,75431,Closed Lost,0,2025-04-16,true,false,0051h0000008jIEybb,7011h00000xBYnnOG1,2025-05-15
+0061h00000q33qlzJk,"Casper, Ward and Kunze - Small Ceramic Shirt",0011h000001TksJkkW,26857,Qualification,20,2025-04-02,false,false,0051h00000RfgpXrg8,,2026-01-16
+0061h00000KHELFa8a,"Osinski, Satterfield and Welch - Awesome Cotton Chicken",0011h00000VH6d581k,38678,Value Proposition,50,2025-10-03,false,false,0051h00000yHLXmN2X,,2026-04-07
+0061h000000DWvEhta,Reilly Group - Soft Concrete Towels,0011h00000jnXo20qA,11433,Needs Analysis,30,2026-03-15,false,false,0051h00000b07JBKee,,2026-06-09
+0061h00000JhWSnlIx,Hermann - Lindgren - Rustic Metal Chicken,0011h00000JdOljAnD,75578,Qualification,20,2026-06-22,false,false,0051h00000wzH4cmfC,7011h00000WO84C3Mh,2026-05-15
+0061h00000uVCarGXx,Mraz - Williamson - Practical Ceramic Bacon,0011h00000sUixWZFr,102795,Prospecting,10,2025-12-06,false,false,0051h000002sWIopB5,7011h00000xBYnnOG1,2026-03-18
+0061h000004CRhZWZp,Little Inc - Intelligent Marble Cheese,0011h00000hv6xqFx9,103749,Closed Won,100,2025-10-17,true,true,0051h00000wzH4cmfC,7011h00000N9c09Vwr,2026-03-06
+0061h00000QIuPtdez,Fisher and Sons - Licensed Gold Bacon,0011h00000nM7ujOSq,49958,Needs Analysis,30,2026-06-13,false,false,0051h00000RfgpXrg8,7011h0000049c0A9ss,2026-04-11
+0061h000008lHsgS8s,"Brown, Sporer and Haley - Intelligent Bamboo Chicken",0011h00000K6mBdwQm,58396,Prospecting,10,2026-04-09,false,false,0051h00000RfgpXrg8,7011h00000kQjN49xA,2025-12-04
+0061h00000dS2CPB6Y,Marvin - Mayer - Unbranded Rubber Tuna,0011h00000nmH73VEn,132989,Value Proposition,50,2025-10-24,false,false,0051h00000aMK1moGP,7011h00000rgZsFwPa,2025-12-23
+0061h00000UZkSNgnr,"Blanda, Hudson and Weber - Luxurious Silk Shoes",0011h00000c1zza2w4,143254,Closed Won,100,2025-11-08,true,true,0051h00000RfgpXrg8,7011h00000wtSFANzi,2026-06-26
+0061h00000n2QnaRqK,Macejkovic - Olson - Unbranded Cotton Ball,0011h00000VP4gWJNW,146780,Qualification,20,2025-04-10,false,false,0051h0000008jIEybb,,2025-01-10
+0061h00000SgYf79Ba,Lang LLC - Small Bamboo Bike,0011h00000A9bzHOoI,62559,Negotiation/Review,90,2025-11-28,false,false,0051h00000osf04Y2f,7011h00000xQmm14Jd,2025-12-08
+0061h0000009GdM24j,Hermann - Fadel - Electronic Marble Gloves,0011h00000LTTUXO6p,45917,Closed Won,100,2026-05-10,true,true,0051h00000yHLXmN2X,,2026-03-01
+0061h0000067HzZMvc,Kiehn Inc - Small Granite Bike,0011h00000caJnlccY,100998,Needs Analysis,30,2025-03-25,false,false,0051h00000aMK1moGP,7011h00000OdVfueZG,2025-10-06
+0061h00000eZS78fjE,Beer - Hilll - Small Ceramic Car,0011h00000Kfa5aPKM,25450,Prospecting,10,2025-07-13,false,false,0051h00000b07JBKee,7011h0000049c0A9ss,2026-03-13
+0061h00000cGR5sMrI,"Kilback, Johnson and Swaniawski - Gorgeous Wooden Cheese",0011h00000j7jM03Dt,108151,Negotiation/Review,90,2025-11-30,false,false,0051h00000aMK1moGP,7011h0000049c0A9ss,2025-07-10
+0061h00000Dfm6n6lG,"Casper, Ward and Kunze - Licensed Ceramic Gloves",0011h000001TksJkkW,106903,Closed Won,100,2025-07-01,true,true,0051h00000RfgpXrg8,,2026-03-04
+0061h00000o6MvV0Fn,"Wisoky, Hickle and Pollich - Intelligent Concrete Cheese",0011h00000fEIPiH64,108059,Needs Analysis,30,2026-01-12,false,false,0051h0000008jIEybb,7011h00000KwDqbIP6,2026-05-19
+0061h00000jkrXiuo3,Kertzmann Inc - Ergonomic Silk Shoes,0011h00000csILRrPd,21113,Prospecting,10,2025-12-19,false,false,0051h00000wzH4cmfC,7011h00000xQmm14Jd,2025-08-14
+0061h00000kNcnkh6v,Hansen - Kunde - Bespoke Gold Soap,0011h00000Tn78nZSU,86110,Qualification,20,2025-07-21,false,false,0051h00000aMK1moGP,,2026-06-08
+0061h00000qq47P8hq,"Rippin, Bayer and Huel - Tasty Wooden Computer",0011h00000bnIZsGwZ,70736,Needs Analysis,30,2025-09-14,false,false,0051h0000008jIEybb,7011h00000WO84C3Mh,2025-01-19
+0061h00000nDTK7O41,"Gerlach, Jacobson and Toy - Unbranded Metal Towels",0011h00000cM2JKe94,127220,Qualification,20,2026-01-29,false,false,0051h0000008jIEybb,7011h00000cDHi506a,2025-01-27
+0061h00000DA7dYzdd,"Sporer, Bahringer and Treutel - Tasty Rubber Pants",0011h000006m18jlpJ,40682,Prospecting,10,2025-10-31,false,false,0051h000002sWIopB5,7011h00000ozZmDG0o,2025-06-21
+0061h00000ZdZeMS0D,Parisian LLC - Fresh Aluminum Gloves,0011h00000KJf6kX4R,10300,Prospecting,10,2025-03-02,false,false,0051h00000wzH4cmfC,,2025-11-25
+0061h00000kSXxIXYs,Kertzmann Inc - Generic Silk Mouse,0011h00000csILRrPd,140397,Negotiation/Review,90,2025-09-07,false,false,0051h00000yHLXmN2X,7011h000003PM2WFAb,2025-12-03
+0061h00000OecIujsb,Daniel Group - Unbranded Marble Gloves,0011h00000rOdAjwVG,86364,Closed Lost,0,2025-03-02,true,false,0051h00000b07JBKee,,2025-12-17
+0061h00000KVVva7GC,Hoppe and Sons - Fresh Metal Pants,0011h00000mhVQkb0m,14250,Closed Won,100,2025-12-09,true,true,0051h0000008jIEybb,,2025-04-03
+0061h00000pxUPSoJx,"Mueller, Vandervort and Murazik - Awesome Aluminum Computer",0011h000002aDWCn74,146521,Negotiation/Review,90,2026-02-18,false,false,0051h0000008jIEybb,,2025-02-27
+0061h00000kTs2opLY,Wuckert - Robel - Gorgeous Silk Tuna,0011h00000nzNhysRh,103657,Value Proposition,50,2026-03-31,false,false,0051h00000iLCzz2LI,,2025-09-16
+0061h00000H4pmhIYR,Cronin - Huel - Licensed Gold Chips,0011h00000LI7oh0tS,111623,Qualification,20,2026-03-10,false,false,0051h00000wzH4cmfC,7011h00000N9c09Vwr,2025-10-25
+0061h00000QXeugdtF,Keebler Inc - Refined Rubber Chips,0011h00000eg9pQcDN,114961,Negotiation/Review,90,2025-10-21,false,false,0051h00000RfgpXrg8,7011h00000eRvl3rxm,2026-03-18
+0061h00000Z6KfydGd,O'Keefe - Collins - Awesome Rubber Computer,0011h00000HgIWZ2Ot,23980,Value Proposition,50,2025-07-26,false,false,0051h000002sWIopB5,,2025-12-24
+0061h00000FZn9cL2x,"Mueller, Vandervort and Murazik - Handcrafted Concrete Tuna",0011h000002aDWCn74,113197,Closed Won,100,2025-05-22,true,true,0051h00000aMK1moGP,,2026-04-05
+0061h00000754KMmmB,Bartell - Dach - Practical Plastic Shoes,0011h00000hwCe9A8v,122424,Prospecting,10,2025-04-22,false,false,0051h00000aMK1moGP,7011h00000ABmHL7h9,2026-01-05
+0061h00000FzOQGwO0,"Casper, Ward and Kunze - Oriental Rubber Chicken",0011h000001TksJkkW,143199,Qualification,20,2025-08-17,false,false,0051h0000008jIEybb,,2025-11-23
+0061h000004FuNJjlT,"Hickle, Turcotte and Roberts - Tasty Steel Pants",0011h000004vCy5q5x,58902,Value Proposition,50,2026-04-25,false,false,0051h00000RfgpXrg8,,2026-04-17
+0061h00000p6NqvQK3,Schmitt - DuBuque - Awesome Aluminum Shirt,0011h00000Rpomvwrj,42229,Qualification,20,2025-08-26,false,false,0051h00000wzH4cmfC,,2025-08-19
+0061h00000xu5S1FpU,Armstrong - Conn - Ergonomic Granite Table,0011h00000RRvZucDN,138078,Needs Analysis,30,2025-09-09,false,false,0051h00000osf04Y2f,,2026-06-28
+0061h00000m2qp3nI5,Mraz - Klein - Gorgeous Cotton Pants,0011h00000X0jbMGPQ,86242,Closed Won,100,2026-06-23,true,true,0051h00000wzH4cmfC,7011h00000ABmHL7h9,2025-12-18
+0061h00000EyFovq0o,Pacocha - O'Conner - Frozen Steel Shoes,0011h00000N3JtXNFN,129908,Closed Lost,0,2025-10-30,true,false,0051h00000b07JBKee,7011h00000wtSFANzi,2025-05-12
+0061h00000MRHBRoiE,"Renner, Lakin and Kessler - Modern Ceramic Fish",0011h00000PpCZneuU,120116,Value Proposition,50,2026-03-05,false,false,0051h00000RfgpXrg8,,2025-02-03
+0061h00000vtOUBaEB,Little Inc - Elegant Aluminum Towels,0011h00000hv6xqFx9,63727,Value Proposition,50,2025-11-01,false,false,0051h00000aMK1moGP,7011h00000oM42jUwU,2025-03-02
+0061h0000029zC6s7F,"Macejkovic, Maggio and Ernser - Intelligent Concrete Keyboard",0011h00000snwQ6PkQ,132284,Needs Analysis,30,2025-03-09,false,false,0051h00000kGKtSNB2,7011h00000cDHi506a,2025-08-10
+0061h00000grqniYfk,Hansen - Kunde - Handcrafted Concrete Bike,0011h00000Tn78nZSU,55446,Value Proposition,50,2025-12-17,false,false,0051h0000008jIEybb,,2025-01-14
+0061h00000IKPinUHv,Treutel and Sons - Electronic Wooden Mouse,0011h00000Yc2xB5Cp,72566,Qualification,20,2025-10-18,false,false,0051h00000kGKtSNB2,,2025-06-21
+0061h00000TAj2KaRu,Daniel Group - Rustic Granite Soap,0011h00000rOdAjwVG,52904,Prospecting,10,2025-05-30,false,false,0051h00000RfgpXrg8,7011h00000NkBsJCSI,2026-06-15
+0061h00000r0Rdv4y5,Hoppe and Sons - Ergonomic Gold Mouse,0011h00000mhVQkb0m,78275,Closed Lost,0,2025-04-12,true,false,0051h0000008jIEybb,,2025-07-30
+0061h00000ajCxT1Hi,Altenwerth and Sons - Fantastic Concrete Tuna,0011h00000DXGJmWYy,98265,Needs Analysis,30,2025-10-06,false,false,0051h00000osf04Y2f,7011h000003PM2WFAb,2025-03-23
+0061h00000tE51DCng,Armstrong - Conn - Licensed Rubber Pants,0011h00000RRvZucDN,72298,Closed Lost,0,2025-11-20,true,false,0051h00000RfgpXrg8,7011h00000ABmHL7h9,2025-02-22
+0061h000002324IVyz,Altenwerth and Sons - Oriental Granite Computer,0011h00000DXGJmWYy,127887,Value Proposition,50,2026-02-15,false,false,0051h00000b07JBKee,,2025-02-11
+0061h00000PWURcd2Q,Koelpin - Wisoky - Soft Granite Shirt,0011h00000BzCI7F2h,44158,Closed Won,100,2025-08-01,true,true,0051h00000iLCzz2LI,7011h00000oM42jUwU,2025-02-14
+0061h000007AtH7qi6,Hermann - Lindgren - Refined Aluminum Fish,0011h00000JdOljAnD,81149,Prospecting,10,2025-08-16,false,false,0051h000002sWIopB5,7011h00000N9c09Vwr,2026-02-03
+0061h00000pIdu7S9j,O'Kon - Jones - Frozen Metal Table,0011h00000QjvOwasO,96853,Qualification,20,2026-06-10,false,false,0051h00000iLCzz2LI,,2025-04-24
+0061h00000pULNTEgj,Kohler Group - Frozen Plastic Mouse,0011h00000YcmFVnuy,103067,Value Proposition,50,2025-11-05,false,false,0051h00000aMK1moGP,,2025-08-07
+0061h00000rdC60gCm,Bechtelar - Wolf - Licensed Gold Chair,0011h00000HtjVacvP,107391,Qualification,20,2025-12-19,false,false,0051h00000wzH4cmfC,,2026-02-20
+0061h000007P3kPyFL,"Leffler, Parisian and Parker - Handcrafted Ceramic Hat",0011h00000CmdTsRG3,104371,Closed Lost,0,2025-05-04,true,false,0051h00000iLCzz2LI,,2025-06-19
+0061h00000Wkr0sqTQ,"Ward, Cole and Jakubowski - Recycled Steel Shirt",0011h00000FNKngXUX,109623,Prospecting,10,2025-05-02,false,false,0051h0000008jIEybb,,2025-05-08
+0061h00000nBUwbMzM,Feeney Group - Intelligent Bronze Towels,0011h000009vI7o1KP,79815,Needs Analysis,30,2025-04-05,false,false,0051h0000008jIEybb,7011h00000kQjN49xA,2026-06-01
+0061h00000kH1b3Q9d,Ondricka - Barrows - Generic Aluminum Towels,0011h00000Ti44DV3e,132621,Closed Won,100,2025-12-02,true,true,0051h00000aMK1moGP,7011h00000oM42jUwU,2026-06-01
+0061h00000yY8Tr7Ww,Hartmann - Parisian - Ergonomic Metal Mouse,0011h00000xEWHmTO3,95806,Value Proposition,50,2025-03-28,false,false,0051h00000wzH4cmfC,,2026-06-08
+0061h00000lTbiAB04,Gislason - Morissette - Soft Marble Table,0011h00000SJmuEZeQ,49926,Qualification,20,2025-02-04,false,false,0051h000002sWIopB5,7011h00000N9c09Vwr,2025-11-15
+0061h00000ugU9hvsG,Koelpin - Wisoky - Recycled Marble Table,0011h00000BzCI7F2h,144796,Closed Won,100,2025-06-24,true,true,0051h000002sWIopB5,,2025-06-12
+0061h00000OGHwy1wx,"Kilback, Johnson and Swaniawski - Rustic Bamboo Shoes",0011h00000j7jM03Dt,10267,Prospecting,10,2025-11-13,false,false,0051h00000RfgpXrg8,7011h000004GLV2wOG,2025-03-14
+0061h00000bX6ZJJ5D,Skiles Inc - Gorgeous Steel Mouse,0011h00000j6Liku75,147541,Prospecting,10,2026-04-01,false,false,0051h0000008jIEybb,7011h000004GLV2wOG,2026-05-28
+0061h00000LWdHuyWn,Hermann - Lindgren - Ergonomic Silk Bacon,0011h00000JdOljAnD,130264,Closed Lost,0,2025-06-11,true,false,0051h00000aMK1moGP,,2025-04-25
+0061h00000inFhuU7Z,Wilkinson Group - Generic Rubber Cheese,0011h00000jVBoRgCc,75329,Needs Analysis,30,2025-06-11,false,false,0051h000002sWIopB5,,2025-01-19
+0061h00000wBkxOGU9,Jacobi - Bartell - Intelligent Aluminum Shirt,0011h00000kG2YbPEj,12736,Value Proposition,50,2025-01-22,false,false,0051h00000kGKtSNB2,,2026-05-29
+0061h00000oXLMhOuw,Little LLC - Luxurious Granite Computer,0011h0000070CxwNiP,123319,Qualification,20,2026-05-05,false,false,0051h00000b07JBKee,,2026-01-29
+0061h000001t2lLLIm,"Haag, Johnson and Fisher - Generic Ceramic Sausages",0011h00000dDjZYdp7,21794,Needs Analysis,30,2025-02-03,false,false,0051h00000kGKtSNB2,7011h00000ozZmDG0o,2025-06-26
+0061h00000nKgK8XVn,"Goodwin, Stokes and Lakin - Unbranded Cotton Bike",0011h00000Nc5bk9wf,32829,Prospecting,10,2026-04-25,false,false,0051h00000osf04Y2f,,2026-02-12
+0061h00000iz7ThUhI,Hagenes and Sons - Incredible Ceramic Chicken,0011h00000ffmMH3fz,28027,Closed Won,100,2026-03-29,true,true,0051h00000kGKtSNB2,,2026-02-17
+0061h00000nFAAiKHR,"McDermott, Strosin and Tremblay - Unbranded Concrete Hat",0011h000004TfQfl19,125541,Negotiation/Review,90,2025-11-22,false,false,0051h00000osf04Y2f,7011h00000xQmm14Jd,2026-04-14
+0061h000002ggYWsrc,Lind - Trantow - Fantastic Aluminum Salad,0011h00000awtOGJwX,42008,Closed Won,100,2025-08-26,true,true,0051h00000b07JBKee,,2025-03-03
+0061h00000EUATJIdf,Lindgren Group - Gorgeous Rubber Bacon,0011h00000huQ7KEkF,127786,Closed Won,100,2025-05-16,true,true,0051h000002sWIopB5,7011h00000KwDqbIP6,2026-04-05
+0061h00000JwpELpTR,"Jerde, Osinski and Luettgen - Gorgeous Aluminum Car",0011h00000TRBNmHHS,86626,Needs Analysis,30,2026-01-30,false,false,0051h000002sWIopB5,,2026-01-15
+0061h00000VERiFbDE,Kunde - Goldner - Rustic Bamboo Towels,0011h00000LJjhXTSB,29647,Needs Analysis,30,2025-04-02,false,false,0051h00000RfgpXrg8,7011h00000xBYnnOG1,2025-10-05
+0061h00000xi8qg7wT,"Ward, Cole and Jakubowski - Small Granite Pizza",0011h00000FNKngXUX,96371,Prospecting,10,2025-02-03,false,false,0051h000002sWIopB5,,2026-02-18
+0061h00000tASJdYYA,Kohler - Macejkovic - Rustic Granite Fish,0011h00000LNh5BupG,122872,Qualification,20,2025-09-09,false,false,0051h00000kGKtSNB2,,2025-11-24
+0061h00000XVoscrfk,Mraz - Klein - Awesome Rubber Soap,0011h00000X0jbMGPQ,127742,Closed Lost,0,2025-08-12,true,false,0051h00000kGKtSNB2,,2025-05-07
+0061h00000qYPoMjS8,Keebler Inc - Intelligent Wooden Fish,0011h00000eg9pQcDN,112329,Negotiation/Review,90,2025-10-01,false,false,0051h000002sWIopB5,7011h00000NkBsJCSI,2025-10-05
+0061h00000Kkl2t1Df,"Pacocha, Bartell and Fay - Practical Ceramic Mouse",0011h000000cltqp3t,102538,Needs Analysis,30,2025-08-07,false,false,0051h0000008jIEybb,7011h00000OdVfueZG,2026-03-10
+0061h00000YPvqtRfY,Macejkovic LLC - Modern Steel Soap,0011h00000LhVOwXyf,29650,Closed Won,100,2025-02-11,true,true,0051h00000kGKtSNB2,7011h00000cDHi506a,2026-04-14
+0061h000007iCJDwZ5,"Schmitt, Hirthe and Sporer - Soft Plastic Chips",0011h00000OdTRJ7eP,99324,Closed Won,100,2026-06-18,true,true,0051h000002sWIopB5,7011h000003PM2WFAb,2026-01-11
+0061h00000AUh6nTFG,Lind - Trantow - Refined Wooden Salad,0011h00000awtOGJwX,86208,Negotiation/Review,90,2026-06-27,false,false,0051h00000osf04Y2f,,2025-07-02
+0061h00000QhDN0irz,Pacocha - O'Conner - Licensed Granite Mouse,0011h00000N3JtXNFN,132349,Closed Lost,0,2026-02-11,true,false,0051h00000wzH4cmfC,7011h00000ozZmDG0o,2025-04-03
+0061h00000kzwmjit3,Ratke - Homenick - Handmade Concrete Tuna,0011h00000FLJwjeJZ,77541,Closed Won,100,2026-04-18,true,true,0051h000002sWIopB5,,2026-01-23
+0061h00000o9wzkDHY,"Hamill, Schuster and O'Reilly - Licensed Metal Sausages",0011h0000048y0CTPA,64376,Prospecting,10,2026-02-08,false,false,0051h00000yHLXmN2X,,2026-02-28
+0061h00000CAH6Az3y,Huels and Sons - Sleek Concrete Hat,0011h00000OXqxS02l,114986,Prospecting,10,2025-05-02,false,false,0051h000002sWIopB5,,2025-01-03
+0061h00000nxXGCyAu,Armstrong - Conn - Small Metal Chair,0011h00000RRvZucDN,86351,Closed Lost,0,2026-06-09,true,false,0051h00000b07JBKee,7011h00000xQmm14Jd,2025-10-01
+0061h000002XUlN2K5,"Langworth, Moore and Farrell - Awesome Cotton Salad",0011h00000xRkNYytW,84950,Needs Analysis,30,2025-06-16,false,false,0051h00000aMK1moGP,7011h00000WO84C3Mh,2026-05-20
+0061h00000K61Q6qJM,"Leffler, Parisian and Parker - Ergonomic Bronze Pizza",0011h00000CmdTsRG3,147284,Closed Won,100,2025-05-17,true,true,0051h000002sWIopB5,,2025-02-07
+0061h0000096UbcZHD,Cruickshank Group - Tasty Cotton Bacon,0011h000001EJlc2QW,43037,Value Proposition,50,2026-02-17,false,false,0051h00000RfgpXrg8,7011h00000N9c09Vwr,2025-05-12
+0061h00000pz2v7YNA,Hilpert - Marks-Rau - Fresh Gold Fish,0011h00000Sn4HoOOh,143778,Closed Won,100,2026-04-17,true,true,0051h00000osf04Y2f,,2025-04-15
+0061h00000ZRK30iDJ,O'Keefe - Collins - Refined Cotton Bacon,0011h00000HgIWZ2Ot,103917,Closed Won,100,2026-01-14,true,true,0051h000002sWIopB5,,2026-04-05
+0061h00000bjjYnxuY,Williamson Group - Fantastic Wooden Bacon,0011h00000evTHg1nZ,93314,Negotiation/Review,90,2025-09-18,false,false,0051h000002sWIopB5,,2025-08-11
+0061h00000T5oErfAD,Lang LLC - Tasty Metal Tuna,0011h00000A9bzHOoI,52574,Negotiation/Review,90,2026-02-19,false,false,0051h00000iLCzz2LI,,2025-08-17
+0061h00000Kl0aPG7w,"Hamill, Schuster and O'Reilly - Ergonomic Cotton Soap",0011h0000048y0CTPA,99235,Closed Won,100,2026-03-27,true,true,0051h00000wzH4cmfC,7011h00000rgZsFwPa,2025-11-04
+0061h00000TOowvx9X,"Osinski, Satterfield and Welch - Practical Cotton Towels",0011h00000VH6d581k,38271,Needs Analysis,30,2025-01-01,false,false,0051h00000RfgpXrg8,,2025-09-27
+0061h00000SLfnFZLa,"Parisian, Hamill-Cummerata and Murphy - Elegant Silk Computer",0011h00000bQs8z4GG,86078,Negotiation/Review,90,2026-02-23,false,false,0051h00000kGKtSNB2,7011h00000xBYnnOG1,2025-10-11
+0061h00000JoNUSRds,Hayes Inc - Generic Rubber Cheese,0011h00000yBGG1Gf6,35634,Negotiation/Review,90,2025-04-22,false,false,0051h00000iLCzz2LI,,2025-05-27
+0061h00000lk0yqtFK,Daniel Group - Fresh Plastic Chair,0011h00000rOdAjwVG,143945,Needs Analysis,30,2025-12-04,false,false,0051h00000wzH4cmfC,7011h00000WO84C3Mh,2025-04-07
+0061h00000HYDpViBM,Cruickshank Group - Practical Marble Hat,0011h000001EJlc2QW,113927,Negotiation/Review,90,2025-04-02,false,false,0051h00000yHLXmN2X,7011h00000rgZsFwPa,2025-08-22
+0061h00000hCi13MNw,Quigley - Wiegand - Modern Plastic Towels,0011h00000YMEOd8h0,143440,Closed Won,100,2025-10-15,true,true,0051h00000iLCzz2LI,,2025-08-15
+0061h00000aYzh6ibe,O'Keefe - Collins - Electronic Bronze Hat,0011h00000HgIWZ2Ot,66356,Qualification,20,2025-02-11,false,false,0051h00000yHLXmN2X,,2025-07-01
+0061h00000jr6un3xu,Graham Inc - Generic Steel Salad,0011h00000QD9Rc80u,110678,Needs Analysis,30,2025-08-19,false,false,0051h00000osf04Y2f,,2025-03-03
+0061h00000KmTGRl1z,"Hickle, Turcotte and Roberts - Gorgeous Rubber Mouse",0011h000004vCy5q5x,53913,Qualification,20,2026-03-17,false,false,0051h00000yHLXmN2X,7011h00000ABmHL7h9,2025-05-15
+0061h00000EyWqdHiJ,"Murphy, Bernhard and Bergnaum - Fresh Ceramic Soap",0011h00000z2J0QLRE,60801,Prospecting,10,2025-08-09,false,false,0051h0000008jIEybb,7011h00000cDHi506a,2025-07-20
+0061h00000Geu0ETpY,Prohaska Group - Sleek Concrete Salad,0011h00000z0okX9zL,109604,Qualification,20,2026-04-08,false,false,0051h0000008jIEybb,,2026-02-04
+0061h000009dAoiTrF,"Pacocha, Bartell and Fay - Electronic Silk Pizza",0011h000000cltqp3t,111901,Closed Won,100,2025-04-11,true,true,0051h00000RfgpXrg8,,2025-12-31
+0061h00000AyuxFXPv,Wuckert - Robel - Fantastic Plastic Pants,0011h00000nzNhysRh,89545,Qualification,20,2026-03-22,false,false,0051h00000yHLXmN2X,,2026-03-29
+0061h00000atjeBu1g,Williamson Group - Rustic Bamboo Chair,0011h00000evTHg1nZ,63568,Needs Analysis,30,2026-05-01,false,false,0051h00000yHLXmN2X,,2025-02-09
+0061h00000LgdvhA7d,"Parisian, Hamill-Cummerata and Murphy - Refined Concrete Sausages",0011h00000bQs8z4GG,7661,Needs Analysis,30,2025-12-24,false,false,0051h00000wzH4cmfC,7011h000003PM2WFAb,2025-06-15
+0061h00000ebc4n4fe,Hagenes and Sons - Incredible Metal Salad,0011h00000ffmMH3fz,86225,Qualification,20,2025-04-14,false,false,0051h00000aMK1moGP,,2025-02-15
+0061h00000CpShETdv,Macejkovic LLC - Awesome Wooden Shoes,0011h00000LhVOwXyf,49355,Closed Won,100,2025-07-26,true,true,0051h00000wzH4cmfC,7011h00000WO84C3Mh,2025-07-03
+0061h00000tYGFVHTQ,Gislason - Morissette - Generic Concrete Cheese,0011h00000SJmuEZeQ,142252,Closed Lost,0,2025-06-04,true,false,0051h00000iLCzz2LI,7011h00000oM42jUwU,2025-01-30
+0061h00000evLSd1if,Graham - Hoeger - Handmade Rubber Chair,0011h00000e01uWuni,27695,Needs Analysis,30,2025-02-24,false,false,0051h00000osf04Y2f,,2026-03-27
+0061h00000Z7f8HuNk,Macejkovic - Olson - Fantastic Wooden Mouse,0011h00000VP4gWJNW,29078,Prospecting,10,2025-02-17,false,false,0051h000002sWIopB5,7011h00000xBYnnOG1,2025-04-23
+0061h00000caRSomYQ,Hilpert - Marks-Rau - Luxurious Bamboo Pizza,0011h00000Sn4HoOOh,122178,Value Proposition,50,2025-09-12,false,false,0051h00000RfgpXrg8,,2026-05-26
+0061h00000swPCliEK,"Langworth, Moore and Farrell - Incredible Wooden Shoes",0011h00000xRkNYytW,140263,Needs Analysis,30,2025-07-18,false,false,0051h0000008jIEybb,7011h00000KwDqbIP6,2025-03-16
+0061h00000mAWNqk3X,"McDermott, Strosin and Tremblay - Frozen Marble Shoes",0011h000004TfQfl19,16267,Value Proposition,50,2025-04-05,false,false,0051h00000b07JBKee,,2025-09-22
+0061h00000uoyQm9R4,Hilpert - Marks-Rau - Handmade Marble Keyboard,0011h00000Sn4HoOOh,38585,Negotiation/Review,90,2025-07-09,false,false,0051h00000wzH4cmfC,7011h00000cDHi506a,2025-02-04
+0061h00000FTmvrDcO,Gislason - Turcotte - Oriental Cotton Gloves,0011h00000rZynhGJ4,14781,Closed Won,100,2026-02-28,true,true,0051h000002sWIopB5,7011h00000xQmm14Jd,2025-04-21
+0061h00000ffnGNdg1,"Boehm, Kemmer and Huel - Rustic Metal Hat",0011h000006vGF9PuA,71530,Closed Won,100,2025-09-04,true,true,0051h00000yHLXmN2X,,2026-01-31
+0061h000002yss5mEL,"Erdman-Ernser, Bogan and Stamm - Bespoke Rubber Tuna",0011h00000lwV50Fuv,47157,Closed Lost,0,2026-03-19,true,false,0051h00000b07JBKee,7011h00000wtSFANzi,2025-04-19
+0061h00000zNp4xQKB,"Kuhic, Schaden and Zboncak - Elegant Granite Mouse",0011h00000DoGdPUni,128136,Closed Won,100,2025-01-25,true,true,0051h00000b07JBKee,,2026-05-11
+0061h00000ON4uQBz2,Ondricka Group - Handcrafted Bamboo Chair,0011h000003OlF7eOo,76373,Negotiation/Review,90,2025-08-01,false,false,0051h00000aMK1moGP,,2025-02-05
+0061h00000wFRExjP9,Hintz LLC - Generic Bronze Towels,0011h000001dOfj2ic,114652,Closed Won,100,2025-02-19,true,true,0051h00000b07JBKee,7011h00000ABmHL7h9,2025-06-02
+0061h00000QnmQtNyV,"Wisoky, Hickle and Pollich - Oriental Marble Bike",0011h00000fEIPiH64,49569,Value Proposition,50,2025-05-13,false,false,0051h00000iLCzz2LI,,2025-08-12
+0061h00000kReVbUzt,"Hermiston, Rosenbaum and Block - Handmade Silk Gloves",0011h00000ukwwpSop,91039,Needs Analysis,30,2025-12-02,false,false,0051h00000aMK1moGP,7011h00000ozZmDG0o,2025-02-23
+0061h00000oKjWKztS,Armstrong - Conn - Rustic Concrete Sausages,0011h00000RRvZucDN,101623,Negotiation/Review,90,2025-09-03,false,false,0051h00000yHLXmN2X,7011h00000xBYnnOG1,2025-02-08
+0061h00000gxb0k8Kr,Wilkinson Group - Refined Marble Shoes,0011h00000jVBoRgCc,9190,Value Proposition,50,2025-09-04,false,false,0051h00000yHLXmN2X,,2025-01-16
+0061h00000M0WSdSAh,Parisian LLC - Gorgeous Concrete Towels,0011h00000KJf6kX4R,42014,Prospecting,10,2025-06-27,false,false,0051h00000osf04Y2f,7011h00000eRvl3rxm,2026-01-12
+0061h00000TFprvahj,Ortiz - Rohan - Awesome Metal Mouse,0011h00000C9SxFnRv,44086,Qualification,20,2026-04-17,false,false,0051h00000aMK1moGP,,2025-07-25
+0061h00000THKmqttN,Hilpert - Marks-Rau - Luxurious Granite Chicken,0011h00000Sn4HoOOh,38093,Closed Lost,0,2025-12-29,true,false,0051h00000kGKtSNB2,,2025-05-30
+0061h00000IRIMuZC7,Keebler Inc - Luxurious Bronze Towels,0011h00000eg9pQcDN,100224,Closed Won,100,2025-05-22,true,true,0051h00000wzH4cmfC,,2026-05-18
+0061h00000DhbBrpiV,"Ward, Cole and Jakubowski - Modern Wooden Soap",0011h00000FNKngXUX,140637,Value Proposition,50,2026-05-28,false,false,0051h0000008jIEybb,,2025-04-11
+0061h00000GtFrAtbt,O'Kon - Jones - Tasty Granite Towels,0011h00000QjvOwasO,11745,Qualification,20,2025-08-30,false,false,0051h00000yHLXmN2X,,2025-07-08
+0061h00000UuckeeRu,Kuphal - Hoeger - Fresh Steel Shirt,0011h00000nnb4a4NK,32712,Qualification,20,2025-08-25,false,false,0051h00000osf04Y2f,7011h00000eRvl3rxm,2026-03-25
+0061h00000bVCueRu2,"Reichert, Runolfsdottir and Sanford - Fresh Aluminum Bacon",0011h00000aGIjoTHP,136784,Closed Lost,0,2025-02-04,true,false,0051h00000wzH4cmfC,7011h00000kQjN49xA,2025-08-20
+0061h00000knKIZ6co,Quigley - Wiegand - Practical Rubber Towels,0011h00000YMEOd8h0,53553,Closed Lost,0,2025-03-24,true,false,0051h00000wzH4cmfC,7011h00000NkBsJCSI,2025-10-18
+0061h00000vxwnsvz1,"Reichert, Runolfsdottir and Sanford - Handmade Concrete Chips",0011h00000aGIjoTHP,38564,Closed Lost,0,2025-12-02,true,false,0051h00000RfgpXrg8,7011h00000KwDqbIP6,2025-07-13
+0061h00000dlRR2HRJ,Beer - Hilll - Soft Aluminum Hat,0011h00000Kfa5aPKM,79618,Value Proposition,50,2026-03-08,false,false,0051h0000008jIEybb,,2026-02-21
+0061h00000ZODKOCRZ,Mraz - Williamson - Luxurious Bronze Tuna,0011h00000sUixWZFr,129075,Prospecting,10,2025-02-04,false,false,0051h00000iLCzz2LI,,2026-03-25
+0061h00000Lq3l2SXC,Erdman - Yost - Ergonomic Plastic Car,0011h00000Ag75z32e,45443,Closed Won,100,2025-12-25,true,true,0051h000002sWIopB5,,2025-05-06
+0061h00000bOyt1iPV,Erdman - Yost - Bespoke Gold Computer,0011h00000Ag75z32e,125892,Qualification,20,2026-06-18,false,false,0051h00000kGKtSNB2,,2025-09-06
+0061h00000e8ZitoSq,"Russel, Nicolas and Crist - Unbranded Ceramic Keyboard",0011h00000IQJxq9LL,94348,Closed Won,100,2025-07-01,true,true,0051h00000RfgpXrg8,7011h000004GLV2wOG,2025-04-13
+0061h00000XU1b6vaO,Daniel Group - Fantastic Steel Salad,0011h00000rOdAjwVG,41048,Value Proposition,50,2026-04-16,false,false,0051h00000yHLXmN2X,,2025-01-16
+0061h00000iJLOkm6d,Mraz - Klein - Gorgeous Cotton Hat,0011h00000X0jbMGPQ,87281,Value Proposition,50,2025-08-25,false,false,0051h00000iLCzz2LI,7011h0000049c0A9ss,2026-04-24
+0061h00000v0lXRJ8b,Hansen - Kunde - Sleek Metal Pizza,0011h00000Tn78nZSU,51389,Needs Analysis,30,2026-05-18,false,false,0051h000002sWIopB5,,2025-03-22
+0061h00000X9LtyfJ0,Cronin - Huel - Fantastic Metal Towels,0011h00000LI7oh0tS,33421,Closed Won,100,2025-04-17,true,true,0051h00000RfgpXrg8,,2025-06-01
+0061h00000tpMjRV2H,Hintz LLC - Rustic Aluminum Salad,0011h000001dOfj2ic,106365,Prospecting,10,2026-05-19,false,false,0051h00000kGKtSNB2,7011h000004GLV2wOG,2026-05-03
+0061h00000cHhg3ODo,Pfeffer - Zemlak - Frozen Gold Computer,0011h00000yqvhCkxQ,117825,Prospecting,10,2025-09-10,false,false,0051h0000008jIEybb,7011h00000xQmm14Jd,2025-07-03
+0061h00000e38ijJgi,Prohaska Group - Handcrafted Plastic Sausages,0011h00000z0okX9zL,147462,Prospecting,10,2025-02-24,false,false,0051h00000wzH4cmfC,7011h0000049c0A9ss,2026-04-30
+0061h00000VBkRGhGd,Hansen - Kunde - Refined Bamboo Chips,0011h00000Tn78nZSU,53806,Qualification,20,2026-04-03,false,false,0051h00000wzH4cmfC,,2025-08-02
+0061h00000KVgDD12C,Cruickshank Group - Oriental Aluminum Sausages,0011h000001EJlc2QW,52264,Closed Won,100,2025-07-15,true,true,0051h00000wzH4cmfC,7011h00000OdVfueZG,2025-09-09
+0061h000007oMov7is,"Gislason, Borer and Hirthe - Electronic Rubber Chair",0011h00000guYkiy0H,61963,Value Proposition,50,2026-03-18,false,false,0051h00000aMK1moGP,7011h00000eRvl3rxm,2026-06-29
+0061h00000STuIVaSL,Marvin - Mayer - Practical Concrete Chair,0011h00000nmH73VEn,24656,Prospecting,10,2026-03-19,false,false,0051h00000RfgpXrg8,7011h00000kQjN49xA,2026-04-22
+0061h00000N8begCHT,"Langworth, Moore and Farrell - Unbranded Marble Fish",0011h00000xRkNYytW,80272,Qualification,20,2025-06-01,false,false,0051h000002sWIopB5,7011h00000wtSFANzi,2026-06-04
+0061h00000wnaJHH0U,Bechtelar - Wolf - Recycled Bamboo Tuna,0011h00000HtjVacvP,7086,Negotiation/Review,90,2025-09-01,false,false,0051h00000iLCzz2LI,7011h00000ozZmDG0o,2026-05-31
+0061h00000wYKX4lBl,"Deckow, Corwin and White-Smitham - Rustic Bamboo Hat",0011h00000cttu5zip,39785,Qualification,20,2025-03-17,false,false,0051h00000aMK1moGP,,2025-03-23
+0061h00000D6p5MtPF,Johns-Fadel and Sons - Small Gold Cheese,0011h00000qCJrbp7d,118999,Closed Won,100,2026-05-13,true,true,0051h00000RfgpXrg8,7011h00000WO84C3Mh,2025-12-23
+0061h00000n8zO45kf,Treutel and Sons - Elegant Silk Cheese,0011h00000Yc2xB5Cp,79661,Closed Won,100,2025-08-18,true,true,0051h00000kGKtSNB2,,2025-08-23
+0061h00000NQiG6NAT,"Rice, Reilly-Kuhlman and Schamberger - Bespoke Granite Chair",0011h00000LxG8Fg4s,39522,Closed Won,100,2026-06-06,true,true,0051h00000osf04Y2f,,2025-12-12
+0061h00000gBWZm8lk,Lang LLC - Licensed Granite Chicken,0011h00000A9bzHOoI,106536,Closed Lost,0,2025-06-14,true,false,0051h00000osf04Y2f,7011h000004GLV2wOG,2025-10-22
+0061h00000Drr2OnXc,Wuckert - Robel - Incredible Bronze Soap,0011h00000nzNhysRh,137200,Closed Lost,0,2025-07-05,true,false,0051h00000osf04Y2f,,2025-03-08
+0061h00000yc2bA5Rn,Ullrich and Sons - Intelligent Concrete Shirt,0011h00000zVq6QLOP,86787,Closed Lost,0,2025-01-09,true,false,0051h00000yHLXmN2X,7011h00000cDHi506a,2026-01-27
+0061h00000FjSqUhYN,"Reichert, Runolfsdottir and Sanford - Handmade Wooden Pizza",0011h00000aGIjoTHP,118429,Needs Analysis,30,2025-06-15,false,false,0051h00000yHLXmN2X,,2025-08-09
+0061h00000rn091ULy,"Mueller, Vandervort and Murazik - Fantastic Rubber Table",0011h000002aDWCn74,89262,Negotiation/Review,90,2025-06-30,false,false,0051h00000aMK1moGP,7011h00000xQmm14Jd,2025-05-11
+0061h0000078h3RI34,"Kuhic, Schaden and Zboncak - Small Marble Chicken",0011h00000DoGdPUni,63610,Negotiation/Review,90,2026-01-08,false,false,0051h0000008jIEybb,,2026-03-31
+0061h00000t9UfzCUZ,Schmitt - DuBuque - Soft Bronze Cheese,0011h00000Rpomvwrj,62755,Closed Won,100,2025-01-03,true,true,0051h00000iLCzz2LI,,2025-01-15
+0061h00000SuDQJxAK,"Russel, Nicolas and Crist - Incredible Gold Computer",0011h00000IQJxq9LL,126457,Closed Lost,0,2025-12-14,true,false,0051h00000iLCzz2LI,,2026-04-20
+0061h00000UrV8vSAQ,Bechtelar - Ratke - Luxurious Steel Bacon,0011h00000FG7j2Mmq,38148,Qualification,20,2025-06-30,false,false,0051h000002sWIopB5,7011h000004GLV2wOG,2025-10-13
+0061h00000Q7vabNok,"Wisoky, Hickle and Pollich - Elegant Marble Keyboard",0011h00000fEIPiH64,85931,Needs Analysis,30,2025-04-16,false,false,0051h00000kGKtSNB2,7011h00000rgZsFwPa,2025-09-06
+0061h00000ps2U7UKF,Bechtelar - Wolf - Oriental Silk Keyboard,0011h00000HtjVacvP,31213,Value Proposition,50,2025-08-29,false,false,0051h00000RfgpXrg8,,2025-11-24
+0061h00000irkyd9CU,Cronin - Huel - Oriental Marble Shirt,0011h00000LI7oh0tS,14282,Negotiation/Review,90,2025-10-11,false,false,0051h00000RfgpXrg8,,2025-12-19
+0061h00000OKFuRtXz,"Hessel, Rodriguez and Emmerich - Elegant Bamboo Soap",0011h000003X1qlRIn,122672,Prospecting,10,2025-02-10,false,false,0051h00000kGKtSNB2,,2026-04-28
+0061h00000EsVKvkFl,Ondricka - Barrows - Unbranded Marble Chicken,0011h00000Ti44DV3e,27614,Closed Won,100,2025-01-03,true,true,0051h00000b07JBKee,7011h00000oM42jUwU,2026-02-09
+0061h00000xlq2qnTj,Keebler Inc - Electronic Bamboo Salad,0011h00000eg9pQcDN,115066,Qualification,20,2026-03-10,false,false,0051h00000iLCzz2LI,7011h00000KwDqbIP6,2026-03-22
+0061h00000VFe6PSqZ,Little Inc - Ergonomic Plastic Tuna,0011h00000hv6xqFx9,91088,Qualification,20,2025-11-29,false,false,0051h000002sWIopB5,7011h00000mBVD2zfB,2025-12-30
+0061h00000OoYN8o95,Lindgren Group - Rustic Gold Gloves,0011h00000huQ7KEkF,69209,Negotiation/Review,90,2025-10-04,false,false,0051h00000RfgpXrg8,7011h00000kQjN49xA,2025-09-04
+0061h00000ITX3LpB2,"Kub-Hayes, Conroy and Gleichner - Bespoke Gold Tuna",0011h000005OSUiguc,35306,Qualification,20,2025-05-15,false,false,0051h00000iLCzz2LI,,2025-04-10
+0061h00000lPIyePud,"Parisian, Hamill-Cummerata and Murphy - Handcrafted Wooden Keyboard",0011h00000bQs8z4GG,11318,Value Proposition,50,2025-03-03,false,false,0051h00000iLCzz2LI,7011h00000PtRbiUlF,2025-01-29
+0061h00000JbfuGie4,Toy Group - Electronic Bronze Salad,0011h00000meavNvhv,90024,Closed Won,100,2025-06-10,true,true,0051h00000osf04Y2f,7011h00000KwDqbIP6,2026-04-01
+0061h00000qKuZ7XqP,Gorczany Inc - Elegant Rubber Keyboard,0011h00000PbmP189i,147368,Closed Won,100,2025-11-13,true,true,0051h000002sWIopB5,,2026-06-17
+0061h00000lfxkDYBg,"Haag, Johnson and Fisher - Gorgeous Marble Sausages",0011h00000dDjZYdp7,140060,Negotiation/Review,90,2026-05-08,false,false,0051h00000wzH4cmfC,7011h00000wtSFANzi,2025-10-19
+0061h00000za06yzPm,Gislason - Morissette - Intelligent Concrete Chips,0011h00000SJmuEZeQ,126251,Closed Won,100,2025-04-25,true,true,0051h00000aMK1moGP,7011h00000mBVD2zfB,2026-04-01
+0061h00000HWKHKGFr,Kunde - Goldner - Small Wooden Cheese,0011h00000LJjhXTSB,10154,Negotiation/Review,90,2025-07-07,false,false,0051h00000kGKtSNB2,,2025-07-10
+0061h00000i6Tib0Wq,"Hessel, Rodriguez and Emmerich - Handmade Bronze Chair",0011h000003X1qlRIn,59024,Negotiation/Review,90,2026-03-19,false,false,0051h00000osf04Y2f,7011h00000xBYnnOG1,2025-03-24
+0061h00000AzVNeXpU,Gorczany Inc - Gorgeous Steel Cheese,0011h00000PbmP189i,123814,Closed Won,100,2025-02-10,true,true,0051h00000yHLXmN2X,,2025-05-26
+0061h000001sblFiWq,Kohler Group - Elegant Concrete Car,0011h00000YcmFVnuy,69473,Closed Won,100,2025-07-26,true,true,0051h00000kGKtSNB2,7011h00000mBVD2zfB,2025-05-27
+0061h00000NC87tSJ7,"McDermott, Strosin and Tremblay - Oriental Silk Gloves",0011h000004TfQfl19,60987,Qualification,20,2025-09-29,false,false,0051h00000kGKtSNB2,7011h00000WO84C3Mh,2025-10-22
+0061h00000roiXzz5c,"Renner, Lakin and Kessler - Bespoke Ceramic Keyboard",0011h00000PpCZneuU,77002,Closed Won,100,2025-07-18,true,true,0051h00000iLCzz2LI,,2026-04-21
+0061h000007MvoY724,"Jerde, Osinski and Luettgen - Oriental Concrete Car",0011h00000TRBNmHHS,49620,Prospecting,10,2025-11-18,false,false,0051h00000RfgpXrg8,,2026-01-29
+0061h00000xWu0Jxzg,Goodwin - Smitham - Bespoke Aluminum Pizza,0011h00000drODCRFh,80847,Needs Analysis,30,2025-01-27,false,false,0051h00000wzH4cmfC,,2025-03-06
+0061h00000SNSTXen6,Graham Inc - Soft Concrete Tuna,0011h00000QD9Rc80u,128407,Prospecting,10,2025-12-22,false,false,0051h0000008jIEybb,7011h00000WO84C3Mh,2025-10-05
+0061h00000C6jACs24,Pfeffer - Zemlak - Small Cotton Gloves,0011h00000yqvhCkxQ,92725,Closed Lost,0,2026-05-04,true,false,0051h00000kGKtSNB2,,2025-03-30
+0061h00000i99ycsfJ,"Hickle, Turcotte and Roberts - Recycled Plastic Towels",0011h000004vCy5q5x,92088,Closed Won,100,2025-08-19,true,true,0051h00000osf04Y2f,,2025-09-20
+0061h00000ckjPVRXj,Kohler - Macejkovic - Generic Aluminum Tuna,0011h00000LNh5BupG,56376,Value Proposition,50,2025-05-02,false,false,0051h0000008jIEybb,,2026-02-15
+0061h00000TVORAOYv,Feeney Group - Handmade Wooden Cheese,0011h000009vI7o1KP,108406,Closed Lost,0,2025-05-19,true,false,0051h00000wzH4cmfC,,2025-02-23

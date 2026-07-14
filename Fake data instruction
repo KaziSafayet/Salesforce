@@ -1,0 +1,69 @@
+See [salesforce_plan.md](file;file:///c%3A/Users/Kazi%20Safayet/Desktop/pbi_salesforce/salesforce_plan.md) that I would like to implement. 
+
+
+I have free trial of sales force account, But I dont have data. my salesforce account is empty.
+
+Generate a realistic Salesforce CRM dataset for demonstrating a commercial Power BI Executive Dashboard.
+
+The dataset must be relationally consistent across multiple CSV files.
+
+Create the following CSV files:
+
+1. Account.csv
+2. Contact.csv
+3. Lead.csv
+4. Opportunity.csv
+5. Campaign.csv
+6. Task.csv
+7. Case.csv
+
+Dataset size
+
+- 150 Accounts
+- 400 Contacts
+- 300 Leads
+- 250 Opportunities
+- 20 Campaigns
+- 200 Cases
+- 800 Tasks
+
+General requirements
+
+• Use realistic company names.
+• Use realistic people names.
+• Use realistic US addresses.
+• Use realistic phone numbers.
+• Use valid email addresses.
+• Use ISO date format (YYYY-MM-DD).
+• All foreign keys must reference valid parent records.
+• Generate data spanning the last 6 months.
+• Opportunities should belong to Accounts.
+• Contacts should belong to Accounts.
+• Tasks should relate to Contacts or Opportunities where appropriate.
+• Cases should relate to Accounts and Contacts.
+• Campaigns should have realistic marketing budgets and expected revenue.
+• Opportunity close dates should be distributed across the past and next 12 months.
+• Probability should align with StageName.
+• Approximately 65% of Opportunities should be Open, 25% Closed Won, and 10% Closed Lost.
+• Lead Status should represent a realistic sales funnel.
+• Industries should include Technology, Healthcare, Manufacturing, Retail, Financial Services, Construction, Education, and Logistics.
+• BillingCountry should include mostly United States with some Canada and United Kingdom.
+• Annual Revenue should range from $50K to $3M.
+• Number of Employees should range from 5 to 200.
+• Campaign ExpectedRevenue should correlate with related Opportunities.
+• Task completion rates should be approximately 75%.
+
+Generate CSV files using these fields only:
+
+For reference:
+
+https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_account.htm 
+https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contact.htm 
+https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_lead.htm 
+https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_opportunity.htm 
+https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_campaign.htm 
+https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_task.htm
+
+Guiding Principle: Will this field ever be used in a visual, slicer, KPI, filter, tooltip, drillthrough, or relationship?
+
+Ensure every CSV can be imported into Salesforce with minimal cleanup and that all relationships remain valid.
